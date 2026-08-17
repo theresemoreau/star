@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scorekode",
+  "source_file": "3.7 scorekode.sas",
+  "source_blob_sha": "f70f121d3222f753eb8ff43af992e1efd30b6f35",
+  "source_commit": "9a3c2b5807f741bc7ba9d21cb3848ff76dce9e72",
+  "notes": "SAS Enterprise Miner decision-tree scoring code (unemployment/re-employment likelihood model, Danish survey data) copied verbatim; substituted the EM-generated &_input./&_output. macro variables with real dataset names, added a 12-row pipe-delimited mock input dataset spanning 8 of the tree's leaf nodes, and defined %DMNORMIP (normalize-in-place) and %DMNORLEN (0-arg length literal) with their documented Enterprise Miner behavior since the repo ships only the tree fragment, not the surrounding EM-generated utility-macro node."
+}
